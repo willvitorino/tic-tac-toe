@@ -4,7 +4,7 @@ Um jogo da velha moderno e interativo desenvolvido com Vue 3, TypeScript e Tailw
 
 ## 🚀 Demo
 
-Acesse o jogo online: [https://SEU_USUARIO.github.io/tic-tac-toe/](https://SEU_USUARIO.github.io/tic-tac-toe/)
+Acesse o jogo online: [https://willvitorino.github.io/tic-tac-toe/](https://willvitorino.github.io/tic-tac-toe/)
 
 ## ✨ Funcionalidades
 
