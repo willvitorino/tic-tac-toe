@@ -1,33 +1,141 @@
----
-difficulty: 2
-training: true
-chapter: "Chapter 5: Challenge Roundup"
-tags: vue
----
+# Tic-Tac-Toe 🎮
 
-# Tic-Tac-Toe
+Um jogo da velha moderno e interativo desenvolvido com Vue 3, TypeScript e TailwindCSS.
 
-# Challenge Description
+## 🚀 Demo
 
-In this challenge, your task is to create a working Tic-Tac-Toe game.
-For those unfamiliar with the game, [here are the rules](https://www.wikihow.com/Play-Tic-Tac-Toe).
+Acesse o jogo online: [https://SEU_USUARIO.github.io/tic-tac-toe/](https://SEU_USUARIO.github.io/tic-tac-toe/)
 
-## Requirements
+## ✨ Funcionalidades
 
-- The game should allow 2 players on the same device to alternate clicking on the game board to add an X or an O
-- When someone get's 3 in a row, the game should stop and the winner be announced
-- Once the game is finished, the user should be able to start a new game.
+- **Dois modos de jogo:**
+  - 👥 Jogador vs Jogador (PvP)
+  - 🤖 Jogador vs Computador (IA inteligente)
+- **Interface moderna** com animações suaves
+- **Placar persistente** durante a sessão
+- **IA estratégica** que segue as regras clássicas do Tic-Tac-Toe
+- **Design responsivo** para todos os dispositivos
+- **Indicadores visuais** de turno e vitória
 
-## Other Considerations
+## 🛠️ Tecnologias
 
-> If you see an any `data-test` property in the boilerplate don't remove it
-> it is needed. If you remove it your code may be invalid for the certificate.
+- **Vue 3** - Framework JavaScript reativo
+- **Vite** - Build tool rápida
+- **TailwindCSS** - Framework CSS utilitário
+- **Node.js 24** - Runtime JavaScript
+- **Yarn** - Gerenciador de pacotes
+- **GitHub Pages** - Hospedagem estática
 
-> TailwindCSS is preinstalled and with default config.
-> It might be helpful for you if you want to have some styles. (Not obligatory)
+## 📋 Pré-requisitos
 
-## Example of finished App
+- Node.js 24 ou superior
+- Yarn
 
-This is an example of what the functionality should look like for the completed exercise.
+## 🏗️ Instalação e Desenvolvimento
 
-![gif of the finished countdown app](https://images.certificates.dev/tic-tac-toe.gif)
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/SEU_USUARIO/tic-tac-toe.git
+   cd tic-tac-toe
+   ```
+
+2. **Instale as dependências:**
+   ```bash
+   yarn install
+   ```
+
+3. **Execute em modo de desenvolvimento:**
+   ```bash
+   yarn dev
+   ```
+
+4. **Acesse no navegador:**
+   ```
+   http://localhost:5173
+   ```
+
+## 🚢 Build e Deploy
+
+### Build local:
+```bash
+yarn build
+yarn preview
+```
+
+### Deploy no GitHub Pages:
+
+O projeto está configurado para deploy automático via GitHub Actions. Para ativar:
+
+1. **Configure seu repositório:**
+   - Vá em `Settings` > `Pages`
+   - Selecione `GitHub Actions` como source
+
+2. **Atualize a URL base:**
+   - No arquivo `vite.config.mjs`, substitua `/tic-tac-toe/` pelo nome do seu repositório
+
+3. **Faça push para a branch main/master:**
+   ```bash
+   git add .
+   git commit -m "🚀 Configuração inicial para GitHub Pages"
+   git push origin main
+   ```
+
+O deploy será executado automaticamente e sua aplicação estará disponível em:
+`https://SEU_USUARIO.github.io/NOME_DO_REPOSITORIO/`
+
+## 🎯 Como Jogar
+
+### Modo Jogador vs Jogador
+1. Clique em "👥 Jogador vs Jogador"
+2. Os jogadores se alternam clicando nas células vazias
+3. X sempre começa primeiro
+4. O primeiro a conseguir 3 em linha ganha!
+
+### Modo vs Computador
+1. Clique em "🤖 vs Computador"
+2. Você joga como X (sempre começa)
+3. O computador joga como O com estratégia inteligente
+4. Tente vencer a IA!
+
+## 🧠 Estratégia da IA
+
+A IA segue uma estratégia hierárquica:
+1. **Vencer** - Completa uma linha se possível
+2. **Bloquear** - Impede a vitória do jogador
+3. **Centro** - Ocupa o centro se disponível
+4. **Cantos** - Prefere cantos estratégicos
+5. **Bordas** - Ocupa bordas como última opção
+
+## 📁 Estrutura do Projeto
+
+```
+tic-tac-toe/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml          # GitHub Actions para deploy
+├── public/
+│   └── favicon.ico
+├── src/
+│   ├── App.vue                 # Componente principal do jogo
+│   └── main.js                 # Ponto de entrada
+├── .nvmrc                      # Versão do Node.js
+├── package.json                # Dependências e scripts
+├── vite.config.mjs             # Configuração do Vite
+└── tailwind.config.js          # Configuração do TailwindCSS
+```
+
+## 🤝 Contribuindo
+
+1. Fork o projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
+
+## 🏆 Créditos
+
+Desenvolvido como parte de um desafio de programação para demonstrar habilidades em Vue 3 e desenvolvimento frontend moderno.
